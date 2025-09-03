@@ -1,0 +1,9 @@
+{
+  "slug": "repoui",
+  "android": {
+    "package": "com.anonymous.repoui"
+  },
+  "ios": {
+    "bundleIdentifier": "com.anonymous.repoui"
+  }
+}
